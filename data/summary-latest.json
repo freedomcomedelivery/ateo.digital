@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T08:47:48.963904+00:00",
+ "generated_at": "2026-12-06T08:12:15.365757+00:00",
  "window_hours": 24,
  "measurements": 486,
  "by_region_provider": [
@@ -13,30 +13,30 @@
   {
    "region": "eu",
    "provider": "Beeline",
-   "ok": 1,
+   "ok": 42,
    "total": 75,
-   "ok_share": 0.0133
+   "ok_share": 0.56
   },
   {
    "region": "eu",
    "provider": "MTS",
-   "ok": 30,
+   "ok": 44,
    "total": 75,
-   "ok_share": 0.4
+   "ok_share": 0.5867
   },
   {
    "region": "eu",
    "provider": "Megafon",
-   "ok": 33,
+   "ok": 45,
    "total": 75,
-   "ok_share": 0.44
+   "ok_share": 0.6
   },
   {
    "region": "eu",
    "provider": "Ростелеком",
-   "ok": 55,
+   "ok": 48,
    "total": 75,
-   "ok_share": 0.7333
+   "ok_share": 0.64
   },
   {
    "region": "sib",
