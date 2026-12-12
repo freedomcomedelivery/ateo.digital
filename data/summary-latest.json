@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T08:26:54.068734+00:00",
+ "generated_at": "2026-12-12T08:25:21.459737+00:00",
  "window_hours": 48,
  "measurements": 486,
  "by_region_provider": [
@@ -13,9 +13,9 @@
   {
    "region": "eu",
    "provider": "Beeline",
-   "ok": 0,
+   "ok": 8,
    "total": 75,
-   "ok_share": 0.0
+   "ok_share": 0.1067
   },
   {
    "region": "eu",
@@ -27,9 +27,9 @@
   {
    "region": "eu",
    "provider": "Megafon",
-   "ok": 40,
+   "ok": 45,
    "total": 75,
-   "ok_share": 0.5333
+   "ok_share": 0.6
   },
   {
    "region": "eu",
