@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-20T05:42:54.110060+00:00",
+ "generated_at": "2026-12-21T08:08:18.896416+00:00",
  "window_hours": 48,
- "measurements": 243,
+ "measurements": 162,
  "by_region_provider": [
   {
    "region": "ea",
@@ -9,13 +9,6 @@
    "ok": 55,
    "total": 75,
    "ok_share": 0.7333
-  },
-  {
-   "region": "eu",
-   "provider": "Ростелеком",
-   "ok": 50,
-   "total": 75,
-   "ok_share": 0.6667
   },
   {
    "region": "sib",
