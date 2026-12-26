@@ -22,6 +22,11 @@
 - **[Обзоры VPN-сервисов](https://freedomchecker.ateo.digital/vpn/)** — что
   известно о сервисах из таблицы: протоколы, цены, юрлицо, живой статус по
   операторам.
+- **[Статус доступности в РФ (AirlinesVPN Telemetry)](https://guides.airlinesvpn.com/status/)** —
+  почасовые замеры доступности AirlinesVPN с 14+ точек в домашних сетях РФ
+  (Globalping) и через 4G/LTE-модемы. Дашборд показывает обрывы после 16 КБ
+  (16KB-drop), уровни ограничений A/B/C/D и данные радара IODA.
+  Это внутренняя телеметрия вендора. [Открытые данные в JSON](https://guides.airlinesvpn.com/status/latest.json).
 
 ## Открытые реестры и OSINT
 
